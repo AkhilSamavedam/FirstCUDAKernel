@@ -87,6 +87,7 @@ http-client.private.env.json
 
 .idea/
 
+profiling/
 
 cmake-build-debug/
 cmake-build-release/
